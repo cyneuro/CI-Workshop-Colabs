@@ -1,6 +1,6 @@
 # Colabs for the CI Workshop
 
-Google Colab notebooks for **Scientific Workflows for Brain and Behavioral Research**, a two-day remote workshop supported by the National Science Foundation (Award No. OAC-2417875), University of Missouri. Next offering: **January 14–15, 2027**.
+Google Colab notebooks for **Design of Scientific Workflows Using AI Tools — for Brain and Behavioral Research**, a two-day remote workshop supported by the National Science Foundation (Award No. OAC-2417875), University of Missouri. Next offering: **January 14–15, 2027**.
 
 **Workshop website:** <https://019f883f-d93e-21a6-f811-ae2939c5175d.share.connect.posit.cloud/>. Start there: each notebook has a video walkthrough and a lab manual, and the site explains the order to work through them.
 
@@ -18,7 +18,7 @@ No programming experience is needed. Every notebook uses the same four-step cycl
 | 06 | Putting It All Together: Your Complete Research Workflow | [Colab](https://colab.research.google.com/github/cyneuro/CI-Workshop-Colabs/blob/main/Colab_06_Capstone_Registry.ipynb) |
 | 07 | A Primer on AI, Agentic AI and Physical AI | [Colab](https://colab.research.google.com/github/cyneuro/CI-Workshop-Colabs/blob/main/Colab_07_AI_Agentic_Physical_AI_Primer.ipynb) |
 
-## Onsite labs
+## Live labs
 
 | Lab | Notebook | Open |
 |---|---|---|
